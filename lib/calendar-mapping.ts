@@ -12,6 +12,7 @@ export const CALENDAR_TO_ROSTER: Record<string, string> = {
   'Andrei Ursu (WRS)': 'Andrei Ursu',
   'Andre Rizo': 'Andre Rizo',
   'Manuel Riva': 'Manuel Riva',
+  'Deliah': 'Delilah',
   'Babasha': 'Babasha',
   'ANTONIA': 'Antonia',
   'Andrew Dum': 'Andrew Dum',
