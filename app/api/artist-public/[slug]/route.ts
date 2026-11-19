@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
 import { genuriPentru, esteAscuns, tierPentru } from '@/lib/genuri-catalog'
+import { CHARTEX_LINKS, CHARTEX_LINKS_BY_SPOTIFY } from '@/lib/chartex-links'
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -63,6 +64,7 @@ export async function GET(req: Request, ctx: { params: Promise<{ slug: string }>
         bio: a.bio || null,
         spotifyId: img?.spotify_id ? String(img.spotify_id).split('-')[0] : null,
         setType: a.set_type || null,
+        chartexUrl: CHARTEX_LINKS[slugArtist(a.nume)] || (img?.spotify_id ? CHARTEX_LINKS_BY_SPOTIFY[String(img.spotify_id).split('-')[0]] : null) || 'https://chartex.com',
         // public: doar media kit. Riderul si UCMR raman pe linkurile cu cod.
         mediaKit: sh?.epk_url || null,
         ...(vreaDocs ? { riderTehnic: sh?.rider_tehnic_url || null, riderAcomodare: sh?.rider_acomodare_url || null, ucmr: sh?.ucmr_url || null } : {}),
