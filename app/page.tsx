@@ -273,8 +273,7 @@ export default function HomePage() {
                 <Link href="/termeni" style={{color:'rgba(255,255,255,0.7)', textDecoration:'none'}}>Termeni</Link>
                 <Link href="/confidentialitate" style={{color:'rgba(255,255,255,0.7)', textDecoration:'none'}}>Confidențialitate</Link>
                 <Link href="/cookies" style={{color:'rgba(255,255,255,0.7)', textDecoration:'none'}}>Cookies</Link>
-                <a href="https://anpc.ro/" target="_blank" rel="noopener noreferrer" style={{color:'rgba(255,255,255,0.7)', textDecoration:'none'}}>ANPC</a>
-                <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer" style={{color:'rgba(255,255,255,0.7)', textDecoration:'none'}}>ANPC — SOL</a>
+                <a href="https://reclamatiisal.anpc.ro" target="_blank" rel="noopener noreferrer" style={{color:'rgba(255,255,255,0.7)', textDecoration:'none'}}>ANPC — SAL</a>
               </div>
             </div>
             <div>
