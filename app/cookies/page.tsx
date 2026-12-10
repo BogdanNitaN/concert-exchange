@@ -51,10 +51,14 @@ export default function CookiesPage() {
           <p>Puteți controla și șterge cookie-urile din setările browserului dumneavoastră. Majoritatea browserelor permit blocarea sau ștergerea cookie-urilor, precum și notificarea la primirea unui cookie nou. Dezactivarea cookie-urilor strict necesare poate afecta funcționarea platformei.</p>
           <p>Instrucțiuni pentru browserele uzuale găsiți în secțiunile de ajutor ale acestora (Chrome, Safari, Firefox, Edge).</p>
 
-          <H>6. Modificări</H>
+          <H>6. Retragerea consimțământului</H>
+          <p>Vă puteți retrage în orice moment acordul pentru cookie-urile care nu sunt strict necesare. Retragerea se face prin ștergerea cookie-urilor din setările browserului, prin blocarea cookie-urilor terțe sau prin folosirea unei ferestre de navigare privată. După retragere, platforma continuă să funcționeze cu cookie-urile strict necesare. Pentru întrebări sau cereri legate de datele dumneavoastră, ne puteți scrie la hello@gigx.ro.</p>
+          <p>Unele componente pot încărca resurse de la terți, de exemplu fonturi (Google Fonts) sau, dacă sunt active campanii, instrumente de măsurare (precum TikTok Pixel). Acestea pot seta propriile cookie-uri, pe care le puteți controla prin aceleași setări de browser descrise mai sus.</p>
+
+          <H>7. Modificări</H>
           <p>Putem actualiza această politică atunci când apar schimbări tehnice sau legislative. Versiunea curentă este publicată pe această pagină, cu data ultimei actualizări.</p>
 
-          <H>7. Contact</H>
+          <H>8. Contact</H>
           <p>Pentru întrebări privind cookie-urile: S.C. MEDIA ARTIST BOOKING S.R.L., e-mail hello@gigx.ro.</p>
         </div>
         <LegalFooter />

@@ -95,9 +95,12 @@ export default function HomePage() {
           <h2 style={{fontSize:'42px', fontWeight:800, color:'#1c1917', letterSpacing:'-1.5px', margin:'0 0 14px', lineHeight:1.1}}>
             Cei care contează,<br/>trec pe aici.
           </h2>
-          <p style={{fontSize:'15px', color:'#78716c', maxWidth:'520px', margin:'0 auto 48px', lineHeight:1.6}}>
+          <p style={{fontSize:'15px', color:'#78716c', maxWidth:'560px', margin:'0 auto 20px', lineHeight:1.6}}>
             +70 de artiști. 1.617 evenimente într-un an.<br/>
             Un standard pe care îl setăm din 2005.
+          </p>
+          <p style={{fontSize:'14px', color:'#a8a29e', maxWidth:'640px', margin:'0 auto 48px', lineHeight:1.7}}>
+            Asigurăm booking de artiști pentru festivaluri și evenimente din România, printre care Untold, Electric Castle, Beach Please, Nibiru, Young Island Festival, Waves Festival și Flight Festival.
           </p>
           <div style={{display:'flex', alignItems:'center', justifyContent:'center', gap:'36px', flexWrap:'wrap', paddingTop:'24px', borderTop:'1px solid #f5f5f4'}}>
             {['HEADLINERS', 'POWER DRAWS', 'TOP DJs', 'LIVE BANDS', 'ICONIC VOICES', 'NEW WAVE'].map((label, i) => (
@@ -270,6 +273,8 @@ export default function HomePage() {
                 <Link href="/termeni" style={{color:'rgba(255,255,255,0.7)', textDecoration:'none'}}>Termeni</Link>
                 <Link href="/confidentialitate" style={{color:'rgba(255,255,255,0.7)', textDecoration:'none'}}>Confidențialitate</Link>
                 <Link href="/cookies" style={{color:'rgba(255,255,255,0.7)', textDecoration:'none'}}>Cookies</Link>
+                <a href="https://anpc.ro/" target="_blank" rel="noopener noreferrer" style={{color:'rgba(255,255,255,0.7)', textDecoration:'none'}}>ANPC</a>
+                <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer" style={{color:'rgba(255,255,255,0.7)', textDecoration:'none'}}>ANPC — SOL</a>
               </div>
             </div>
             <div>

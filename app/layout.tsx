@@ -2,8 +2,9 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'GIGx — booking artiști pentru evenimente',
-  description: '30 de minute până la prețul real. Booking artistic riguros, din 2005.',
+  title: 'GIGx — booking artiști pentru evenimente și festivaluri',
+  description: 'Booking de artiști pentru evenimente și festivaluri din România: Untold, Electric Castle, Beach Please, Nibiru, Young Island, Waves, Flight Festival. 30 de minute până la prețul real, din 2005.',
+  keywords: ['booking artisti', 'booking festival', 'Untold', 'Electric Castle', 'Beach Please', 'Nibiru', 'Young Island Festival', 'Waves Festival', 'Flight Festival', 'Forward Agency', 'GIGx', 'artisti evenimente', 'booking Romania'],
   metadataBase: new URL('https://gigx.ro'),
   manifest: '/manifest.webmanifest',
   alternates: {
